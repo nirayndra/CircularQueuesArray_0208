@@ -44,5 +44,14 @@ public:
     }
 
     void remove () {
+        //cek apakah antrian kosong
+        if (FRONT == -1)
+        {
+            cout << "\nQueue underflow\n" << endl;
+            return;
+        }
+
+        cout << "\nThe elemen deleted from the queue is: " << queue_array[FRONT] << "\n";
+
     }
 };
