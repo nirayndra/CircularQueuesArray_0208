@@ -52,7 +52,7 @@ public:
         }
 
         cout << "\nThe elemen deleted from the queue is: " << queue_array[FRONT] << "\n";
-//jika antrian hanya memiliki satu elemen
+        //jika antrian hanya memiliki satu elemen
         if (FRONT == REAR)
         {
             FRONT = -1;
@@ -66,5 +66,8 @@ public:
             else
                 FRONT = FRONT + 1;
         }
+    }
+
+    void display () {
     }
 };
