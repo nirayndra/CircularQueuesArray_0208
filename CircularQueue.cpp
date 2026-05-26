@@ -112,3 +112,6 @@ public:
         }
     }
 };
+
+int main() {
+}
